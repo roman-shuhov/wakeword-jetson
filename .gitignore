@@ -1,0 +1,19 @@
+# Training data (too large for git)
+synthetic_samples/
+output/
+*.npy
+*.onnx
+*.tflite
+*.wav
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
